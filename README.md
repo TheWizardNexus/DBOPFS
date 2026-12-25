@@ -7,8 +7,8 @@
 [![npm version](https://img.shields.io/npm/v/dbopfs.svg)](https://www.npmjs.com/package/dbopfs)
 [![npm monthly downloads](https://img.shields.io/npm/dm/dbopfs.svg)](https://www.npmjs.com/package/dbopfs)
 [![GitHub Pages deployment](https://github.com/TheWizardNexus/DBOPFS/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/TheWizardNexus/DBOPFS/actions/workflows/pages.yml)
-[![release tests](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FTheWizardNexus%2FDBOPFS%2Fmain%2Frelease%2Fbadges%2Ftests.json)](https://thewizardnexus.github.io/DBOPFS/status.html)
-[![code coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FTheWizardNexus%2FDBOPFS%2Fmain%2Frelease%2Fbadges%2Fcoverage.json)](https://thewizardnexus.github.io/DBOPFS/status.html)
+[![release tests](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FTheWizardNexus%2FDBOPFS%2Fmain%2Frelease%2Fbadges%2Ftests.json)](https://dbopfs.thewizardnexus.com/status.html)
+[![code coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FTheWizardNexus%2FDBOPFS%2Fmain%2Frelease%2Fbadges%2Fcoverage.json)](https://dbopfs.thewizardnexus.com/status.html)
 [![GitHub release](https://img.shields.io/github/v/release/TheWizardNexus/DBOPFS?sort=semver)](https://github.com/TheWizardNexus/DBOPFS/releases)
 [![PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-d7a84d)](LICENSE)
 
@@ -16,7 +16,7 @@ DBOPFS is a browser-native database built directly on the [Origin Private File S
 
 This `1.0.0` package preserves the production ARCANE OS runtime byte-for-byte. Its surrounding package, release tests, coverage evidence, licensing, and documentation are new; the three implementation files are unchanged.
 
-[Read the documentation](https://thewizardnexus.github.io/DBOPFS/) · [Inspect with the Studio Extension](https://thewizardnexus.github.io/DBOPFS/studio.html) · [Open the playground](https://thewizardnexus.github.io/DBOPFS/playground/) · [Review release evidence](https://thewizardnexus.github.io/DBOPFS/status.html) · [The Wizard Nexus](https://thewizardnexus.com/technology.html)
+[Read the documentation](https://dbopfs.thewizardnexus.com/) · [Inspect with the Studio Extension](https://dbopfs.thewizardnexus.com/studio.html) · [Open the playground](https://dbopfs.thewizardnexus.com/playground/) · [Review release evidence](https://dbopfs.thewizardnexus.com/status.html) · [The Wizard Nexus](https://thewizardnexus.com/technology.html)
 
 ## Install
 
@@ -82,7 +82,7 @@ Use a `.json` key when you want `get()` to parse an object. Plain-text keys retu
 
 ## Inspect with DBOPFS Studio
 
-[DBOPFS Studio](https://thewizardnexus.github.io/DBOPFS-Studio/) is a
+[DBOPFS Studio](https://dbopfs-studio.thewizardnexus.com/) is a
 Chromium extension for exploring and managing an origin's DBOPFS applications,
 tables, and records. Open it from the browser toolbar to connect Studio to the
 current site, or open DevTools (the Console), select the dedicated **DBOPFS
@@ -90,7 +90,7 @@ Studio** panel, and choose **Open Studio window** to connect it to the inspected
 page.
 
 The extension is currently installed from source as an unpacked build. Follow
-the [DBOPFS Studio Extension guide](https://thewizardnexus.github.io/DBOPFS/studio.html)
+the [DBOPFS Studio Extension guide](https://dbopfs.thewizardnexus.com/studio.html)
 for installation, both connection paths, origin boundaries, and troubleshooting.
 
 ## Core model
@@ -113,7 +113,7 @@ The folder is an organizational boundary, not a security boundary. A hostile or 
 
 Trusted apps can deliberately share a browser-local database by using the same application ID and agreeing on the same tables and data formats. An app can also download validated seed data from a server and write it locally, or implement authenticated synchronization across browsers, devices, and machines. DBOPFS 1.0.0 does not provide the server, authentication, authorization, encryption, conflict handling, or sync protocol; those parts must be built for the application's security needs. Built-in preload or synchronization support may be considered in a future release if there is enough interest.
 
-[Arcane OS](https://thewizardnexus.github.io/ARCANE-OS/) already supports DBOPFS database export/import and packaged database prepopulation. See the [application-scoping architecture guide](https://thewizardnexus.github.io/DBOPFS/architecture.html#security) for diagrams and deployment guidance.
+[Arcane OS](https://thewizardnexus.github.io/ARCANE-OS/) already supports DBOPFS database export/import and packaged database prepopulation. See the [application-scoping architecture guide](https://dbopfs.thewizardnexus.com/architecture.html#security) for diagrams and deployment guidance.
 
 ## Readiness
 
@@ -142,11 +142,11 @@ window.addEventListener('dbopfs-ready', ({detail}) => {
 | Raw files | `writeFile`, `readFile`, `getFileMetadata` |
 | Lifecycle | `clearAllStorage`, `downloadCompressedPNG`, `restoreFromPNG` |
 
-The [API reference](https://thewizardnexus.github.io/DBOPFS/api.html) documents signatures, return values, cache behavior, and existing error semantics.
+The [API reference](https://dbopfs.thewizardnexus.com/api.html) documents signatures, return values, cache behavior, and existing error semantics.
 
-The `tables` property is a page-local in-memory cache: it belongs only to the current loaded page, is not durable storage, and is not automatically refreshed when another tab or script changes OPFS. Read the [cache guide](https://thewizardnexus.github.io/DBOPFS/guides.html#cache) before relying on cached reads.
+The `tables` property is a page-local in-memory cache: it belongs only to the current loaded page, is not durable storage, and is not automatically refreshed when another tab or script changes OPFS. Read the [cache guide](https://dbopfs.thewizardnexus.com/guides.html#cache) before relying on cached reads.
 
-Storage methods are asynchronous and return promises. The [async patterns guide](https://thewizardnexus.github.io/DBOPFS/async.html) explains when to await immediately, when to start independent work and await it later, and why `await` gives sequencing rather than a multi-record transaction.
+Storage methods are asynchronous and return promises. The [async patterns guide](https://dbopfs.thewizardnexus.com/async.html) explains when to await immediately, when to start independent work and await it later, and why `await` gives sequencing rather than a multi-record transaction.
 
 ## ARCANE OS migration
 
@@ -170,8 +170,8 @@ The release test installs the packed tarball into a clean consumer fixture and v
 Release tests use [`vanilla-test@2.1.0`](https://github.com/RIAEvangelist/vanilla-test) in Google Chrome against real OPFS on localhost. The test toolchain requires Node.js 22.12 or newer; this does not change the browser runtime requirements for DBOPFS itself. The current evidence contains 87 unique cases across Unit (37), Functional (34), Integration (12), and Regression (4) suites. Chrome precise coverage is captured for the three runtime modules. Release tests do not run in GitHub Actions; the repository's Pages-only workflow deploys the documentation. Badges are generated from the final release evidence committed under `release/`.
 
 <p>
-  <a href="https://thewizardnexus.github.io/DBOPFS/status.html#screenshots"><img src="docs/assets/vanilla-test-results.png" alt="Vanilla-test browser results: 87 passed, 0 failed, 0 skipped across four suites" width="49%"></a>
-  <a href="https://thewizardnexus.github.io/DBOPFS/status.html#screenshots"><img src="docs/assets/chrome-coverage-results.png" alt="Chrome precise runtime coverage: 86.68 percent" width="49%"></a>
+  <a href="https://dbopfs.thewizardnexus.com/status.html#screenshots"><img src="docs/assets/vanilla-test-results.png" alt="Vanilla-test browser results: 87 passed, 0 failed, 0 skipped across four suites" width="49%"></a>
+  <a href="https://dbopfs.thewizardnexus.com/status.html#screenshots"><img src="docs/assets/chrome-coverage-results.png" alt="Chrome precise runtime coverage: 86.68 percent" width="49%"></a>
 </p>
 
 ```sh
@@ -193,7 +193,7 @@ npm run release:test
 DBOPFS is built by **[The Wizard Nexus](https://thewizardnexus.com/)** (*Where WiZdom Meets Innovation*) as the local-first browser storage foundation across the ARCANE ecosystem:
 
 - **Technology & Tools Catalog:** [thewizardnexus.com/technology.html](https://thewizardnexus.com/technology.html)
-- **DBOPFS Studio:** [thewizardnexus.github.io/DBOPFS-Studio/](https://thewizardnexus.github.io/DBOPFS-Studio/) — Chromium extension for inspecting and managing DBOPFS tables and records
+- **DBOPFS Studio:** [dbopfs-studio.thewizardnexus.com/](https://dbopfs-studio.thewizardnexus.com/) — Chromium extension for inspecting and managing DBOPFS tables and records
 - **ARCANE OS & Arcane OS SDK:** [ARCANE OS](https://thewizardnexus.github.io/ARCANE-OS/) · [Arcane OS SDK](https://thewizardnexus.github.io/arcane-os-sdk/)
 - **Applications powered by local-first storage:** [Redress](https://redress.thewizardnexus.com/) · [Sentinel](https://sentinel.thewizardnexus.com/) · [PreCrisis](https://precrisis.ai/)
 - **Roshi's Local MCP Suite:** [thewizardnexus.com/technology.html](https://thewizardnexus.com/technology.html) — 31+ local-first Model Context Protocol servers
