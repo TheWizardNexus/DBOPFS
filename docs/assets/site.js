@@ -48,6 +48,12 @@ function installNavigation(){
             close();
         }
     });
+    document.addEventListener('keydown',event=>{
+        if(event.key==='Escape'&&toggle.getAttribute('aria-expanded')==='true'){
+            close();
+            toggle.focus();
+        }
+    });
 
     const desktop=window.matchMedia('(min-width:58.01rem)');
     desktop.addEventListener?.('change',event=>{
