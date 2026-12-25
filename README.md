@@ -16,7 +16,7 @@ DBOPFS is a browser-native database built directly on the [Origin Private File S
 
 This `1.0.0` package preserves the production ARCANE OS runtime byte-for-byte. Its surrounding package, release tests, coverage evidence, licensing, and documentation are new; the three implementation files are unchanged.
 
-[Read the documentation](https://thewizardnexus.github.io/DBOPFS/) · [Inspect with the Studio Extension](https://thewizardnexus.github.io/DBOPFS/studio.html) · [Open the playground](https://thewizardnexus.github.io/DBOPFS/playground/) · [Review release evidence](https://thewizardnexus.github.io/DBOPFS/status.html)
+[Read the documentation](https://thewizardnexus.github.io/DBOPFS/) · [Inspect with the Studio Extension](https://thewizardnexus.github.io/DBOPFS/studio.html) · [Open the playground](https://thewizardnexus.github.io/DBOPFS/playground/) · [Review release evidence](https://thewizardnexus.github.io/DBOPFS/status.html) · [The Wizard Nexus](https://thewizardnexus.com/technology.html)
 
 ## Install
 
@@ -187,6 +187,16 @@ npm run release:test
 - Browser storage quotas, eviction rules, and backup APIs vary by browser.
 - Importing in Node.js or SSR without browser globals is unsupported.
 - Existing implementation behavior is documented rather than silently changed for `1.0.0`.
+
+## The Wizard Nexus ecosystem
+
+DBOPFS is built by **[The Wizard Nexus](https://thewizardnexus.com/)** (*Where WiZdom Meets Innovation*) as the local-first browser storage foundation across the ARCANE ecosystem:
+
+- **Technology & Tools Catalog:** [thewizardnexus.com/technology.html](https://thewizardnexus.com/technology.html)
+- **DBOPFS Studio:** [thewizardnexus.github.io/DBOPFS-Studio/](https://thewizardnexus.github.io/DBOPFS-Studio/) — Chromium extension for inspecting and managing DBOPFS tables and records
+- **ARCANE OS & Arcane OS SDK:** [ARCANE OS](https://thewizardnexus.github.io/ARCANE-OS/) · [Arcane OS SDK](https://thewizardnexus.github.io/arcane-os-sdk/)
+- **Applications powered by local-first storage:** [Redress](https://redress.thewizardnexus.com/) · [Sentinel](https://sentinel.thewizardnexus.com/) · [PreCrisis](https://precrisis.ai/)
+- **Roshi's Local MCP Suite:** [thewizardnexus.com/technology.html](https://thewizardnexus.com/technology.html) — 31+ local-first Model Context Protocol servers
 
 ## License
 
